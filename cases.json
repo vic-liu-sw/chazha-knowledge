@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "cases": [
     {
       "id": "romance",
@@ -184,6 +184,62 @@
       ],
       "sourceURL": "https://www.1spc.npa.gov.tw/ch/app/faq/view?id=1879&module=faq&serno=8cba94a3-2062-490e-862f-01ed4e499ea6",
       "sourceName": "警政署保安警察第一總隊｜常見詐騙手法"
+    },
+    {
+      "id": "parcel",
+      "title": "假冒物流／報關業者",
+      "summary": "以包裹配送異常、地址錯誤、報關或認證問題為由，要求透過陌生連結補款、輸入金融或身分資料。請自行打開原物流或報關服務核對。",
+      "contexts": [
+        "包裹",
+        "物流",
+        "宅配",
+        "貨運",
+        "報關",
+        "海關",
+        "EZ WAY"
+      ],
+      "signals": [
+        "需補運費",
+        "補繳運費",
+        "補繳費用",
+        "地址錯誤請點",
+        "重新付款",
+        "填寫信用卡",
+        "實名認證失敗",
+        "點擊連結認證"
+      ],
+      "sourceURL": "https://moda.gov.tw/ADI/antifraud/af-bulletin/goods/21860",
+      "sourceName": "數位產業署｜高風險商品週報"
+    },
+    {
+      "id": "privacy-extortion",
+      "title": "假交友／私密影像勒索",
+      "summary": "陌生網友取得私密影像或個資後，以公開、散布或騷擾威脅要求金錢。停止交付款項，保留證據並向警方求助。",
+      "contexts": [
+        "交友軟體",
+        "網友",
+        "網路男友",
+        "網路女友",
+        "私密照",
+        "裸照",
+        "裸聊",
+        "私密影片",
+        "不雅照"
+      ],
+      "signals": [
+        "威脅公開",
+        "散布照片",
+        "散佈照片",
+        "要我匯款",
+        "要求匯款",
+        "勒索金錢",
+        "否則公開",
+        "否則散布",
+        "否則散佈",
+        "要我付錢"
+      ],
+      "sourceURL": "https://www.pbs.npa.gov.tw/ch/app/data/view?id=18740&module=wg183&serno=3e54550c-5380-43c0-b92c-d3672e2d6974",
+      "sourceName": "警察廣播電臺｜假交友防詐宣導"
     }
   ]
 }
