@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "version": 1,
+  "cases": [
+    {
+      "id": "romance",
+      "title": "假交友／愛情詐騙",
+      "summary": "透過網路建立親密關係，再要求借錢、匯款、代付境外包裹費用或共同投資。關係承諾不能證明身分。",
+      "contexts": [
+        "網友",
+        "親愛的",
+        "交友軟體",
+        "交友網站",
+        "網戀",
+        "網路交友",
+        "海外軍官",
+        "戰地軍官",
+        "軍醫",
+        "未婚夫",
+        "未婚妻",
+        "寶貝",
+        "結婚基金",
+        "男朋友",
+        "女朋友"
+      ],
+      "signals": [
+        "請先匯款",
+        "要我匯款",
+        "要我轉帳",
+        "要求匯款",
+        "叫我轉帳",
+        "可以借我",
+        "可不可以借我",
+        "包裹卡海關",
+        "包裹被海關",
+        "付關稅",
+        "繳關稅",
+        "要我投資虛擬貨幣",
+        "保證獲利",
+        "代付稅金",
+        "為結婚基金匯款",
+        "結婚基金先入金"
+      ],
+      "sourceURL": "https://www.cib.npa.gov.tw/ch/app/data/view?id=1909&module=wg116&serno=064fe6c9-ae2c-40d2-a7df-2e5a4223091f",
+      "sourceName": "刑事警察局｜假交友詐騙"
+    },
+    {
+      "id": "apple-billing",
+      "title": "假冒 Apple 禮品卡扣款",
+      "summary": "收到不明交易通知後，被引導至陌生客服或通訊帳號操作金融服務。應自行核實交易。",
+      "contexts": [
+        "Apple 禮品卡",
+        "蘋果禮品卡",
+        "Apple Store 禮品卡",
+        "Apple",
+        "蘋果"
+      ],
+      "signals": [
+        "加入 LINE 客服",
+        "聯繫專員",
+        "取消交易",
+        "操作網路銀行",
+        "回傳驗證碼",
+        "取消訂單"
+      ],
+      "sourceURL": "https://www.ey.gov.tw/Page/88F151FFCE5C741E/fff62d59-c421-4937-b309-689ddb6cc7b3",
+      "sourceName": "行政院｜打詐中心"
+    },
+    {
+      "id": "investment",
+      "title": "假投資",
+      "summary": "冒稱投資顧問或透過社群誘導在不明平台入金，或以額外費用為由阻止提款。",
+      "contexts": [
+        "投資",
+        "股票",
+        "虛擬貨幣",
+        "加密貨幣",
+        "投資平台",
+        "投資群組",
+        "帶單"
+      ],
+      "signals": [
+        "穩賺不賠",
+        "保證獲利",
+        "保證收益",
+        "私人帳戶",
+        "繳保證金",
+        "無法出金",
+        "解凍費",
+        "限時入金"
+      ],
+      "sourceURL": "https://www.1spc.npa.gov.tw/ch/app/faq/view?id=1879&module=faq&serno=8cba94a3-2062-490e-862f-01ed4e499ea6",
+      "sourceName": "警政署保安警察第一總隊｜常見詐騙手法"
+    },
+    {
+      "id": "customer",
+      "title": "假客服金融操作",
+      "summary": "以付款設定異常或重複扣款為由，要求受害人透過網銀或其他付款工具操作。",
+      "contexts": [
+        "客服",
+        "扣款",
+        "訂單",
+        "銀行"
+      ],
+      "signals": [
+        "配合解除設定",
+        "解除分期",
+        "回傳驗證碼",
+        "操作網路銀行",
+        "操作ATM",
+        "購買遊戲點數"
+      ],
+      "sourceURL": "https://www.1spc.npa.gov.tw/ch/app/faq/view?id=1879&module=faq&serno=8cba94a3-2062-490e-862f-01ed4e499ea6",
+      "sourceName": "警政署保安警察第一總隊｜常見詐騙手法"
+    },
+    {
+      "id": "impersonation",
+      "title": "假冒公務機關",
+      "summary": "聲稱涉及案件，要求金融操作或不得與親友討論。獨立核對官方管道。",
+      "contexts": [
+        "警察",
+        "檢警",
+        "法院",
+        "檢察官",
+        "健保局",
+        "公務機關",
+        "中華電信"
+      ],
+      "signals": [
+        "監管帳戶",
+        "偵查不公開",
+        "涉及洗錢",
+        "轉接警察",
+        "配合監管",
+        "交付存摺"
+      ],
+      "sourceURL": "https://www.1spc.npa.gov.tw/ch/app/faq/view?id=1879&module=faq&serno=8cba94a3-2062-490e-862f-01ed4e499ea6",
+      "sourceName": "警政署保安警察第一總隊｜常見詐騙手法"
+    },
+    {
+      "id": "family",
+      "title": "假冒親友",
+      "summary": "陌生帳號自稱親友換了號碼，再以急用等理由要求付款。",
+      "contexts": [
+        "換手機號碼",
+        "換號碼",
+        "新手機號碼",
+        "舊手機",
+        "兒子",
+        "女兒",
+        "親戚",
+        "朋友"
+      ],
+      "signals": [
+        "要我匯款",
+        "請先匯款",
+        "幫我轉帳",
+        "臨時急用",
+        "投資周轉",
+        "借我一下",
+        "請幫我匯款"
+      ],
+      "sourceURL": "https://www.1spc.npa.gov.tw/ch/app/faq/view?id=1879&module=faq&serno=8cba94a3-2062-490e-862f-01ed4e499ea6",
+      "sourceName": "警政署保安警察第一總隊｜常見詐騙手法"
+    },
+    {
+      "id": "shopping",
+      "title": "假網拍／購物",
+      "summary": "透過社群提供不合理低價商品，要求脫離原平台私下交易。",
+      "contexts": [
+        "網拍",
+        "購物",
+        "演唱會門票",
+        "名牌包",
+        "限量球鞋",
+        "賣家"
+      ],
+      "signals": [
+        "私下交易",
+        "私人帳戶",
+        "先匯款",
+        "加LINE交易",
+        "脫離平台付款"
+      ],
+      "sourceURL": "https://www.1spc.npa.gov.tw/ch/app/faq/view?id=1879&module=faq&serno=8cba94a3-2062-490e-862f-01ed4e499ea6",
+      "sourceName": "警政署保安警察第一總隊｜常見詐騙手法"
+    }
+  ]
+}
